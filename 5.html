@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <input type="text" id="t1">
+    <input type="text" id="t2">
+    <input type="button" value="plus" id="res">
+    <div id="otvet">Text</div>
+</body>
+<script>
+    let t1=document.querySelector("#t1");
+    let t2=document.querySelector("#t2");
+    let otvet=document.querySelector("#otvet");
+    document.querySelector("#res").onclick=function(){
+        otvet.innerHTML=+t1.value + +t2.value;
+    }
+</script>
+</html>

@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <input type="color" id="borderColor">
+        <input type="number" id="borderWidth">
+        <input type="button" value="change" id="changeTable">
+    </form>
+<table border="3" id="table">
+    <tr>
+        <td>1</td>
+        <td>2</td>
+        <td>3</td>
+    </tr>
+    <tr>
+        <td>4</td>
+        <td>5</td>
+        <td>6</td>
+    </tr>
+    <tr>
+        <td>7</td>
+        <td>8</td>
+        <td>9</td>
+    </tr>
+</table>
+</body>
+<script>
+    let bc=document.querySelector("#borderColor");
+    let bw=document.querySelector("#borderWidth");
+    let table=document.querySelector("#table");
+    document.querySelector("#changeTable").onclick=function(){
+        table.style.borderColor=bc.value;
+        table.style.borderWidth=bw.value+"px";
+    }
+</script>
+</html>

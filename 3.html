@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <form action="">
+        <input type="color" id="text">
+        <input type="color" id="background">
+        <input type="button" value="Change">
+    </form>
+    <p id="txt">Lorem ipsum dolor sit amet consectetur adipisicing elit. Delectus voluptate ullam obcaecati quas reprehenderit veniam ipsum, est veritatis mollitia ex labore optio amet perspiciatis corporis placeat dolores at molestias eligendi.</p>
+</body>
+<script>
+    let text=document.querySelector("#text");
+    let back=document.querySelector("#background");
+    let p=document.querySelector("#txt");
+    document.querySelector("[type=button]").onclick=function(){
+        p.style.color=text.value;
+        document.body.style.backgroundColor=back.value;
+    }
+</script>
+</html>
